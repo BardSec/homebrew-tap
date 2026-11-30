@@ -1,8 +1,8 @@
 # Token is "bardsec-transcribe": homebrew/cask already has "transcribe"
 # (Transcribe!, a music transcription app).
 cask "bardsec-transcribe" do
-  version "0.6.0"
-  sha256 "1365a542ef4ef5f6123ea47043280d85d7d270d357d33ecd5afb86bb6df12fcc"
+  version "0.6.2"
+  sha256 "f21e981ee3e6159dcc421b6bcca097a5aae20d37c5cf31b0cef11143902d7b14"
 
   url "https://github.com/BardSec/transcribe-releases/releases/download/v#{version}/Transcribe-#{version}.dmg"
   name "Transcribe"
